@@ -15,19 +15,28 @@ const pillars: { spot: SpotKey; no: string; title: string; desc: string; url: st
 
 export default function Home() {
   return <>
-    <section className="hero"><div className="container hero-layout">
-      <div className="hero-copy">
-        <span className="eyebrow">Investigação · Ceará · Emendas federais</span>
-        <h1>O caminho <mark>do dinheiro.</mark></h1>
-        <p>Quem decide para onde vão as emendas parlamentares, quem recebe os recursos e o que os documentos realmente permitem descobrir?</p>
-        <div className="hero-actions"><PrimaryLink href="/investigacao">Começar a leitura</PrimaryLink><Link className="button button-ghost" href="/mapa">Explorar os dados <ArrowUpRight size={17} /></Link></div>
+    {/* Foto de fragmento da cédula de R$ 100: única foto decorativa do site (ADR-022). */}
+    <section className="hero">
+      <img className="hero-photo" src="/images/hero-cedula.jpg" alt="" aria-hidden="true" width={1800} height={1014} fetchPriority="high" decoding="async" />
+      <svg className="hero-grain" aria-hidden="true" focusable="false"><filter id="hero-grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves={3} seed={7} stitchTiles="stitch" /><feColorMatrix values="0 0 0 0 .95  0 0 0 0 .93  0 0 0 0 .9  1.6 0 0 0 -.7" /></filter><rect width="100%" height="100%" filter="url(#hero-grain)" /></svg>
+      <span className="hero-side" aria-hidden="true">Cédula de R$ 100 · Efígie da República</span>
+      <p className="hero-credit">Foto: <a href="https://unsplash.com/photos/3SR040CKpB0" target="_blank" rel="noreferrer">Daniel Dan / Unsplash</a></p>
+      <div className="container hero-layout">
+        <div className="hero-copy">
+          <span className="eyebrow">Investigação · Ceará · Emendas federais</span>
+          <h1>O caminho <mark>do dinheiro.</mark></h1>
+          <p>Quem decide para onde vão as emendas parlamentares, quem recebe os recursos e o que os documentos realmente permitem descobrir?</p>
+          <div className="hero-actions"><PrimaryLink href="/investigacao">Começar a leitura</PrimaryLink><Link className="button button-ghost" href="/mapa">Explorar os dados <ArrowUpRight size={17} /></Link></div>
+        </div>
       </div>
-      <Figure className="hero-art"><CaminhoArt /></Figure>
-    </div></section>
+      <div className="container"><nav className="hero-steps" aria-label="Etapas da plataforma">
+        {pillars.map(p => <Link key={p.no} href={p.url} className="hero-step"><b>{p.no}</b><strong>{p.title}</strong><span>{p.desc}</span></Link>)}
+      </nav></div>
+    </section>
 
-    <section className="intro-section container"><div className="intro-grid">
-      <div className="eyebrow">A proposta</div>
-      <div><h2>Transparência não é apenas publicar números. <span>É permitir compreendê-los.</span></h2><p>O RASTRO combina reportagem explicativa, investigação documental e ferramentas de exploração. A primeira versão terá foco nas emendas federais com destinação identificável ao Ceará.</p><Link className="text-link" href="/dados">Conheça nossos critérios <ArrowUpRight size={16} /></Link></div>
+    <section className="intro-section container"><div className="intro-grid has-art">
+      <div><span className="eyebrow">A proposta</span><h2>Transparência não é apenas publicar números. <span>É permitir compreendê-los.</span></h2><p>O RASTRO combina reportagem explicativa, investigação documental e ferramentas de exploração. A primeira versão terá foco nas emendas federais com destinação identificável ao Ceará.</p><Link className="text-link" href="/dados">Conheça nossos critérios <ArrowUpRight size={16} /></Link></div>
+      <Figure><CaminhoArt /></Figure>
     </div></section>
 
     <section className="pillars-section"><div className="container">

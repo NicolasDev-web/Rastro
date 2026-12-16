@@ -19,7 +19,7 @@ Todas as versões: loading, vazio, erro, demo, parcial, auditado. Esconder contr
 - **AC04** 360px não tem scroll horizontal indesejado.
 - **AC05** Modo demo exibe aviso persistente antes do primeiro valor.
 - **AC06** Gráficos têm rótulos ou alternativa de tabela.
-- **AC07** Toda ilustração tem `aria-label` descritivo e nenhuma legenda visível explicando que é desenho (ADR-016); nenhuma imagem gerada por IA na interface; foto só quando documental, com autor, licença e legenda factual.
+- **AC07** Toda ilustração tem `aria-label` descritivo e nenhuma legenda visível explicando que é desenho (ADR-016); nenhuma imagem gerada por IA na interface; foto só quando documental, com autor, licença e legenda factual. Única exceção decorativa: o fragmento de cédula no fundo do hero da home (ADR-022), com crédito visível.
 - **AC08** Ilustrações não retratam pessoas reais, logotipos, brasões ou símbolos partidários, nem sugerem irregularidade sem base factual.
 - **AC09** Exceção de fotografia: retrato **oficial** de parlamentar só na aba de autores, com o mesmo tratamento para todos (preto e branco, mesmo recorte, mesmo tamanho) e crédito institucional visível; sem foto oficial → iniciais. Nenhuma foto em reportagem ou chamada sem relação documental.
 
@@ -32,6 +32,7 @@ Todas as versões: loading, vazio, erro, demo, parcial, auditado. Esconder contr
 - [x] T02.06 Galeria de componentes (`/componentes`).
 - [ ] T02.07 Testes visuais 360/768/1440 e acessibilidade — **parcial**: desde 24/11/2026 o CI mede 360, 768 e 1440 px e roda o axe (WCAG 2.1 A/AA) nas rotas principais. Faltam leitor de tela real e zoom de texto a 200%.
 - [x] T02.08 Biblioteca de ilustrações editoriais (`components/Illustrations.tsx`) substituindo fotos IA.
+- [x] T02.09 Hero da home com fragmento fotográfico da cédula de R$ 100 e etapas 01–04; `CaminhoArt` na seção "A proposta" (ADR-022).
 
 ## Evidências de verificação (19/11/2026, modo demonstração)
 

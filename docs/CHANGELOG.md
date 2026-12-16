@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.14.2 — foto da cédula no hero da home
+
+- O hero da home ganha de fundo uma foto macro da Efígie da República numa cédula de R$ 100 (Daniel Dan / Unsplash, crédito visível), em preto e branco, com véu de tinta, retícula e grão, e uma faixa com as etapas 01 Entender, 02 Explorar, 03 Verificar e 04 Acompanhar. A ilustração do percurso (`CaminhoArt`) passa para a seção "A proposta". Exceção ao ADR-006 registrada no ADR-022.
+
 ## 0.14.1 — reabertura dos casos sem causa
 
 - Os 35 casos sem causa documentada foram reabertos em 24/11/2026 com duas fontes que a primeira rodada não usou: o registro de convênios da API do Portal (valor liberado e data da última liberação) e o módulo de transferências especiais do Transferegov (empenho, documento hábil e ordem bancária). **7 passaram a explicados; ficam 28 sem causa** (56 explicados no total).
