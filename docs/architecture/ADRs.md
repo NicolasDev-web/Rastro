@@ -117,3 +117,22 @@ Nunca se liga por nome do beneficiário, valor, município ou data, nem se compl
 **Por quê:** a raiz do projeto na Vercel é o repositório, sem build. Em 21/11/2026, cada push na `main` publicou o repositório cru e o site respondeu 404 até um `vercel promote` do último deploy bom. O site depende do pacote de dados local (fora do Git), então a Vercel não consegue gerá-lo a partir do repositório.
 
 **Consequências:** `main` pode receber push sem derrubar o site. Rollback segue por `vercel promote <deploy anterior>` (SPEC 06, AC07). Se um dia o build passar a rodar na Vercel, esta ADR precisa ser revista junto com a forma de levar o pacote de dados até lá.
+
+## ADR-021 — Controle de atualização por fonte e por pacote
+
+**Decisão:** comparar os manifestos da versão aprovada e da candidata, incluindo a seleção de documentos e o ponteiro estadual. Revisar a conciliação e o registro da investigação quando mudar o arquivo CGU de emendas ou a seleção documental.
+
+**Por quê:** o identificador de snapshot da CGU cobre o arquivo de emendas. Documentos de pagamento, Transferegov e cadastros legislativos podem mudar independentemente.
+
+**Consequências:** a comparação é somente leitura. A atualização continua manual, com revisão do candidato, ensaio de recuperação em prévia e registro por versão. O arquivo de operação descreve o material que precisa ser preservado junto de cada release.
+
+## ADR-022 — Foto de fragmento de cédula no hero da home
+
+**Decisão (16/12/2026):** o hero da home passa a ter como fundo uma foto macro do rosto da Efígie da República numa cédula de R$ 100 (Daniel Dan, Unsplash, licença Unsplash), em preto e branco, escurecida, com véu de tinta, retícula e grão de papel. A `CaminhoArt` desce para a seção "A proposta". É a única foto decorativa do site; o resto da identidade continua sendo ilustração (ADR-006).
+
+**Por quê:** pedido do responsável pelo projeto, a partir de uma referência visual (macro de cédula em P&B atrás da manchete). A cédula é o objeto do tema — dinheiro público — e a gravura conversa com a linguagem de impresso do site. A Efígie é uma figura alegórica, não uma pessoa real.
+
+**Limites:** só um fragmento, nunca a cédula inteira; ampliado muito acima de 125% do tamanho real, em P&B e com retícula, sem possibilidade de ser confundido com uma nota (critérios da cartilha da Segunda Família do Real do Banco Central, que trata jornalismo e educação como interesse legítimo e exige consulta prévia para uso publicitário). A foto não sugere irregularidade nem serve de prova visual. Crédito visível no hero; imagem `aria-hidden` (decorativa).
+
+**Consequências:** ADR-006 e AC07 da SPEC 02 ganham esta exceção, registrada em `design/IMAGENS-E-CREDITOS.md`. Se o site passar a ter uso publicitário, ou se o Banco Central indicar outra regra, a foto sai e a `CaminhoArt` volta ao hero.
+

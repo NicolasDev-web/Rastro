@@ -19,6 +19,14 @@ O RASTRO usa **ilustração editorial desenhada** como linguagem visual principa
 - Baixadas no pipeline para `raw_data/fotos/` com SHA-256 em `data/manifests/fotos.jsonl`; copiadas para `apps/web/public/fotos/` (fora do Git). O site não carrega imagens direto dos servidores oficiais.
 - Mesmo tratamento para todos: preto e branco, recorte quadrado, sem filtros que alterem expressão. Nunca usar retrato em chamada de reportagem.
 
+## Exceção: foto de fragmento de cédula no hero da home (ADR-022)
+
+- Arquivo: `apps/web/public/images/hero-cedula.jpg` (1800×1014, JPEG). Recorte do rosto da Efígie da República numa cédula de R$ 100, girado 90°, convertido para P&B, com contraste ajustado.
+- Original: Daniel Dan, Unsplash — https://unsplash.com/photos/3SR040CKpB0 (baixado em 16/12/2026). Licença Unsplash: https://unsplash.com/license
+- Crédito visível no canto do hero: "Foto: Daniel Dan / Unsplash".
+- Tratamento na tela: escurecida, véu de tinta, retícula e grão; só um fragmento, nunca a cédula inteira; ampliado muito acima de 125% do tamanho real (critério da cartilha do Banco Central para reprodução de cédulas). `aria-hidden`, sem texto alternativo (decorativa).
+- Não é prova visual de nenhum fato e não sugere irregularidade.
+
 ## Se uma reportagem precisar de fotografia documental
 
 Fotografia entra apenas quando **documenta** algo da apuração (obra visitada, documento fotografado, local verificado), nunca como ambientação genérica. Nesse caso:

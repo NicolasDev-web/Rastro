@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.13.2 — foto da cédula no hero da home
+
+- O hero da home ganha de fundo uma foto macro da Efígie da República numa cédula de R$ 100 (Daniel Dan / Unsplash, crédito visível), em preto e branco, com véu de tinta, retícula e grão, e uma faixa com as etapas 01 Entender, 02 Explorar, 03 Verificar e 04 Acompanhar. A ilustração do percurso (`CaminhoArt`) passa para a seção "A proposta". Exceção ao ADR-006 registrada no ADR-022.
+
 ## 0.13.1 — diagramação da reportagem 03 e filtro dos deputados estaduais
 
 - Reportagem 03, "Três caminhos": os blocos herdavam o estilo de capítulo (texto colado na borda, espaço vazio embaixo, título grande demais). Viraram cartões próprios, com número de emendas em destaque, fatos em lista e a linha "A trilha para…". A frase sobre o Banco do Brasil passou a citar a porcentagem calculada.

@@ -38,7 +38,7 @@ Cantos retos. Bordas de 2px em tinta para cartões, painéis, molduras de ilustr
 
 ## Ilustração editorial
 
-Todas as imagens do protótipo são **vetores originais desenhados em código** (`apps/web/components/Illustrations.tsx`). Não há fotografia nem imagem gerada por IA.
+Todas as imagens do protótipo são **vetores originais desenhados em código** (`apps/web/components/Illustrations.tsx`). Não há imagem gerada por IA. A única fotografia decorativa é o fragmento da cédula no hero da home (ADR-022).
 
 - **Técnica:** colagem de papel recortado + risografia: cores chapadas da paleta, retícula de meio-tom (`pattern` de pontos), grão de papel (`feTurbulence`) e borda levemente irregular (`feDisplacementMap`). Contornos em tinta 2.5px e "sombra" deslocada de papel.
 - **Vocabulário de metáforas:** documento, carimbo, lupa, moeda, rastro pontilhado, edifício legislativo esquemático, estrada, mandacaru, carnaúba, cidade pequena com igreja e caixa d'água.
@@ -76,7 +76,7 @@ WCAG 2.2 AA; HTML semântico; `prefers-reduced-motion`; foco 3px visível; texto
 
 ## Direção visual de páginas
 
-- **Home:** hero em tinta com manchete gigante e `CaminhoArt`; pilares com spots; explorador; faixa papel-2 com `SertaoArt`; evidências; lista de pautas; seção escura com `CongressoArt` + `CtaBar`.
+- **Home:** hero de tela cheia com foto macro da Efígie da República (cédula de R$ 100) em P&B, escurecida, com véu de tinta à esquerda, retícula e grão; manchete gigante, CTAs, crédito da foto e faixa de etapas 01–04 no pé do hero (ADR-022); seção "A proposta" com `CaminhoArt`; pilares com spots; explorador; faixa papel-2 com `SertaoArt`; evidências; lista de pautas; seção escura com `CongressoArt` + `CtaBar`.
 - **Investigação:** manchete com marca-texto, ilustração de abertura 16:10, sumário lateral, corpo em serif, `DocumentosArt` no capítulo de rastreabilidade.
 - **Reportagens:** grade de cartões quadrados com rótulo sobre a arte.
 - **Mapa / Fluxos / Autores / Glossário:** `PageHero` com ilustração própria; mapa com explorador, tabela acessível e destinos não municipais separados; fluxo com status nas ligações.
